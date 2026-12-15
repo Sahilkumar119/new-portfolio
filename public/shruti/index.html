@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex,noai,noimageai"><meta name="referrer" content="no-referrer">
+<script>if(!/\/$/.test(location.pathname))location.replace(location.pathname+"/"+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff8ef">
+<meta name="description" content="A little handmade scrapbook for my best friend.">
+<title>A Little Book of Us</title><link rel="icon" href="assets/flower.svg"><link rel="stylesheet" href="styles.css">
+<script src="content.js" defer></script><script src="script.js" defer></script><script src="studio.js" defer></script>
+</head><body>
+<svg aria-hidden="true" class="svg-defs" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v13c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v13"/></symbol>
+<symbol id="i-note" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></symbol>
+<symbol id="i-album" viewBox="0 0 24 24"><path d="M7 5h14v12H7zM3 8v12h15M8 15l4-4 3 3 2-2 4 4"/><circle cx="17" cy="9" r="1"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10 12 4l8 6v10H4zM10 20v-6h4v6"/></symbol>
+</defs></svg>
+<header class="site-nav" id="site-nav" hidden>
+<a href="#cover" class="wordmark" aria-label="Back to the cover"><img src="assets/flower.svg" alt=""> <span>A Little Book of Us</span></a>
+<nav aria-label="Scrapbook pages">
+<a href="#cover" data-link="cover"><svg><use href="#i-home"/></svg><span>Cover</span></a>
+<a href="#memories" data-link="memories"><svg><use href="#i-book"/></svg><span>Memories</span></a>
+<a href="#messages" data-link="messages"><svg><use href="#i-note"/></svg><span>Messages</span></a>
+<a href="#album" data-link="album"><svg><use href="#i-album"/></svg><span>Album</span></a>
+</nav>
+</header>
+<main id="main">
+<section class="page cover" id="page-cover" data-page="cover" aria-labelledby="cover-title">
+ <div class="corner-wash"></div><img class="flower cover-flower-top" src="assets/flower.svg" alt="">
+ <p class="dedication tape-small" id="dedication">FOR MY BEST FRIEND</p>
+ <h1 id="cover-title" tabindex="-1">A Little Book of Us</h1>
+ <p class="cover-subtitle" id="subtitle">Before we turn the page</p>
+ <div class="gift" id="gift" aria-hidden="true">
+   <div class="book-fallback"></div><img class="book-art" src="assets/book.webp" alt="" fetchpriority="high">
+   <div class="cover-print"><div id="cover-photo" class="photo"></div></div>
+   <svg class="ribbon" viewBox="0 0 560 350" width="560" height="350" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="band" x1="0" y1="144" x2="0" y2="204" gradientUnits="userSpaceOnUse"><stop stop-color="#F1B493"/><stop offset=".24" stop-color="#FFD8BB"/><stop offset=".68" stop-color="#EDAA86"/><stop offset="1" stop-color="#D98E70"/></linearGradient><linearGradient id="loop" x1="0" y1="0" x2=".77" y2="1"><stop stop-color="#D8896B"/><stop offset=".38" stop-color="#FFD4B3"/><stop offset=".7" stop-color="#F6B698"/><stop offset="1" stop-color="#CE8267"/></linearGradient><pattern id="weave" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 1h4M1 0v4" stroke="#fff4e9" stroke-width=".55" opacity=".44"/></pattern></defs>
+      <path d="M18 152q230 18 524-5v47Q268 216 19 198z" fill="url(#band)"/><path d="M18 152q230 18 524-5v47Q268 216 19 198z" fill="url(#weave)"/>
+      <path d="M267 179c-59-90-148-104-161-60-14 53 72 81 163 79l5-21c-84-3-144-25-143-51 2-16 59-6 118 52zM284 176c59-77 159-105 176-58 18 61-87 99-176 76l-5-14c65 8 154-22 154-49 0-20-64-6-126 47z" fill="url(#loop)" stroke="#de9d7d" stroke-width="2"/>
+      <path d="M270 184c-31 19-50 60-79 109l-19-31-32 5c34-39 65-68 125-91zm15-3c57 12 86 58 102 126l24-31 36 8c-24-45-67-91-148-109z" fill="url(#loop)" stroke="#dc9a7b" stroke-width="2"/>
+      <path d="M259 168q19-7 38 0l4 27q-20 12-40 3z" fill="#e9a380" stroke="#cf9479" stroke-width="2"/><path d="M264 172l5 24m7-27 4 30m6-31 4 28m5-25 4 22" stroke="#ffd2ad" opacity=".53"/>
+   </svg>
+ </div>
+ <button class="paper-button main-button" id="unwrap" type="button">Untie the ribbon</button>
+ <p class="cover-hint">A small gift, made just for you.</p>
+ <img class="flower cover-flower-foot" src="assets/flower.svg" alt="">
+</section>
+<section class="page inside" id="page-memories" data-page="memories" aria-labelledby="memories-title" hidden>
+ <header class="page-top"><p class="kicker">A few of my favorites</p><h1 id="memories-title" tabindex="-1">Little moments, <span>big memories</span></h1><p>Some of the best days didn't feel like big days at the time.</p></header>
+ <div class="collage" id="collage" aria-label="Featured memories"><img src="assets/flower.svg" class="flower collage-flower-a" alt=""><button class="scrap pink-note" id="inside-joke" type="button"><span>Remember<br>this?</span><small>Tap for a note</small></button><img src="assets/flower.svg" class="flower collage-flower-b" alt=""></div>
+ <div class="paper-actions"><button class="paper-button sage" type="button" id="random">Pick a random memory</button><a class="paper-button" href="#album"><svg><use href="#i-album"/></svg> Open the album</a></div>
+ <p class="handwritten margin-note">The little things were the big things.</p>
+ <a class="end-envelope" href="#messages"><span class="envelope-flap"></span><img src="assets/flower.svg" alt=""><span>Letters tucked inside</span></a>
+</section>
+<section class="page inside" id="page-messages" data-page="messages" aria-labelledby="messages-title" hidden>
+ <header class="page-top"><p class="kicker">Tucked into the back of the book</p><h1 id="messages-title" tabindex="-1">A few words <span>for you</span></h1><p>Little notes you can open in any order.</p></header>
+ <div class="note-stack" id="note-stack"></div>
+ <button class="end-envelope letter-toggle" id="letter-toggle" type="button" aria-expanded="false" aria-controls="last-letter"><span class="envelope-flap"></span><img src="assets/flower.svg" alt=""><span>One last note</span></button>
+ <article id="last-letter" class="letter-paper" hidden><p class="handwritten" id="letter-greeting"></p><div id="letter-body"></div><p class="handwritten signature" id="letter-signature"></p></article>
+</section>
+<section class="page inside" id="page-album" data-page="album" aria-labelledby="album-title" hidden>
+ <header class="page-top"><p class="kicker">The photos that didn't fit on one page</p><h1 id="album-title" tabindex="-1">The photo <span>album</span></h1><p>Tap a print to look closer. The best caption might be the one you remember.</p></header>
+ <div class="album-top"><span class="album-count" id="album-count" aria-live="polite"></span><button class="paper-button" type="button" id="add-photos">Add photos</button></div>
+  <div id="album-grid" class="album-grid"></div><button class="paper-button more-button" id="more" type="button" hidden>Show more photos</button>
+ <p class="album-privacy">Photos added here stay in this browser unless you export them.</p>
+</section>
+</main>
+<footer class="site-footer" id="site-footer" hidden><span>Kept with care.</span><button type="button" id="edit">Open the studio</button></footer>
+<dialog id="story-dialog" aria-labelledby="story-title"><div class="dialog-paper">
+ <button class="close-circle" type="button" data-close="story" aria-label="Close memory">×</button>
+ <div id="story-photo" class="dialog-photo" hidden></div><p class="kicker" id="story-kicker"></p><h2 id="story-title"></h2><p id="story-body"></p>
+ <div class="dialog-actions" id="story-controls" hidden><button class="paper-button" id="prev-photo" type="button">Previous</button><button class="paper-button" id="next-photo" type="button">Next</button></div>
+</div></dialog>
+<dialog id="studio" class="studio" aria-label="Studio"></dialog>
+<p class="toast" id="toast" role="status" hidden></p>
+<noscript><p class="noscript">This gift needs JavaScript to show the letters and photos.</p></noscript>
+</body></html>
